@@ -1,4 +1,4 @@
-# Sintaka
+# SintakaPYID
 
 Penerjemah dua arah antara **Python** dan **Sintaka**, syntax buatan berbahasa Indonesia.
 Konversi Python memakai modul `ast`, sehingga seluruh konstruksi Python yang didukung
